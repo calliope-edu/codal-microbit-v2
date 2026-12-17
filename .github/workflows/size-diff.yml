@@ -22,7 +22,7 @@ on:
 jobs:
   size-diff:
     name: Run Bloaty
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     steps:
       #########################
       # Install the toolchain #
